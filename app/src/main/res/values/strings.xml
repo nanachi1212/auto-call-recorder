@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gemini錄音</string>
+    <string name="accessibility_service_label">Gemini錄音 輔助服務</string>
+    <string name="accessibility_service_description">偵測一般通話與 LINE 語音通話狀態，並在背景維持系統麥克風錄音權限（僅在本機錄音，絕不連網）。</string>
+    <string name="notification_listener_label">Gemini錄音 通知偵測</string>
+</resources>

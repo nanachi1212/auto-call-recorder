@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="recordings"
+        path="Recordings/" />
+    <files-path
+        name="staging"
+        path="staging/" />
+</paths>
